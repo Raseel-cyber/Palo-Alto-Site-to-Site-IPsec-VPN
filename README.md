@@ -101,18 +101,7 @@ The complete technical report includes:
 - Connectivity testing and results
 - Troubleshooting and recommendations
 
-[View Full Technical Report](Palo Alto Project.pdf)
-
-### Documentation Note
-
-The network topology summary in the original report contains an IP addressing inconsistency.
-
-The final validated LAN networks are:
-
-- Saudi Arabia: 192.168.20.0/24
-- London: 192.168.30.0/24
-
-These addresses are consistent with the documented firewall configurations and connectivity tests.
+[View Full Technical Report](Palo_Alto_Project.pdf)
 
 ## Project Team
 
@@ -121,11 +110,7 @@ These addresses are consistent with the documented firewall configurations and c
 - Alhnouf Yasser Almatrafi
 - Renad Ghassan Baqbaq
 - Esraa Sultan Alsaedi
-
-## Acknowledgments
-
-Special thanks to Eng. Mohamed Mostafa for his valuable guidance and support throughout the project.
-
+- 
 ---
 
 **Note:** This project was implemented in a virtual lab environment for educational and practical training purposes.
