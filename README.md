@@ -11,7 +11,7 @@ The project focused on secure network communication, firewall configuration, VPN
 
 ## Technologies & Tools
 
-- Palo Alto Networks Firewalls (PAN-OS)
+- Palo Alto Networks Firewalls
 - GNS3
 - VMware Workstation
 - IKE / IPsec VPN
@@ -101,8 +101,6 @@ The complete technical report includes:
 - Connectivity testing and results
 - Troubleshooting and recommendations
 
-[View Full Technical Report](Palo_Alto_Project.pdf)
-
 ## Project Team
 
 - Rasil Ahmed Alharbi
@@ -110,7 +108,7 @@ The complete technical report includes:
 - Alhnouf Yasser Almatrafi
 - Renad Ghassan Baqbaq
 - Esraa Sultan Alsaedi
-- 
+  
 ---
 
 **Note:** This project was implemented in a virtual lab environment for educational and practical training purposes.
