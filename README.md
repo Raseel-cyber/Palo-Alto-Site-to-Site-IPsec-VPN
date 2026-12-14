@@ -101,7 +101,7 @@ The complete technical report includes:
 - Connectivity testing and results
 - Troubleshooting and recommendations
 
-[View Full Technical Report](Site-to-Site-IPsec-VPN.pdf)
+[View Full Technical Report](Palo Alto Project.pdf)
 
 ### Documentation Note
 
